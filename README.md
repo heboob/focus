@@ -14,7 +14,9 @@ und schlägt vor, wann mehr Gewicht drauf darf.
 ## Was Focus kann
 
 - Eigene Trainingspläne selbst zusammenstellen, aus über 260 Übungen mit Suche und Filter nach Muskelgruppe
+- Trainingstage als Karten mit Vorschau, Start mit 3-2-1-Countdown
 - Beim Training: letztes Gewicht sehen, Vorschlag ist schon eingetragen, Satz abhaken
+- Animiertes Vorschaubild neben jeder Übung (von ExerciseDB, nur mit Internet)
 - Erhöhungs-Vorschläge nach doppelter Progression
 - Pausen-Timer pro Übung, Aufwärmsätze zählen nicht mit
 - Zusammenfassung mit Vergleich zum letzten Mal und neuen Rekorden
@@ -29,6 +31,6 @@ und schlägt vor, wann mehr Gewicht drauf darf.
 
 ## Daten
 
-Alle Trainingsdaten bleiben auf dem Gerät. Es gibt kein Konto. Wer das automatische Backup einschaltet, lädt nur eine auf dem Gerät verschlüsselte Kopie hoch, die ohne den eigenen Wiederherstellungsschlüssel niemand lesen kann.
+Alle Trainingsdaten bleiben auf dem Gerät. Es gibt kein Konto. Wer das automatische Backup einschaltet, lädt nur eine auf dem Gerät verschlüsselte Kopie hoch, die ohne den eigenen Wiederherstellungsschlüssel niemand lesen kann. Die Übungsbilder lädt der Browser direkt von ExerciseDB (exercisedb.dev); deren Server sieht dabei wie bei jeder Webseite die IP-Adresse.
 
 Dieses Repo enthält nur die veröffentlichte App, nicht den Quellcode.
