@@ -19,6 +19,7 @@ und schlägt vor, wann mehr Gewicht drauf darf.
 - Pausen-Timer pro Übung, Aufwärmsätze zählen nicht mit
 - Zusammenfassung mit Vergleich zum letzten Mal und neuen Rekorden
 - Muskel-Karte für jede Übung und für jedes Training, dazu eine Wochen-Heatmap mit Sätzen pro Muskel
+- Geschätzte Erholung pro Muskel nach dem Training, mit Zeitpunkt, wann er wieder bereit ist
 - Fortschritts-Diagramme, Trend-Karten und ein Hinweis bei Stillstand
 - Körpergewicht wöchentlich oder täglich eintragen, mit Verlauf
 - Kalender, Wochenziel und Backup als Datei
