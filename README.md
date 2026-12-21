@@ -1,0 +1,27 @@
+# Focus
+
+Ein persönlicher Krafttraining-Tracker fürs iPhone. Focus zeigt bei jeder Übung, was beim letzten Mal geschafft wurde,
+und schlägt vor, wann mehr Gewicht drauf darf.
+
+**App öffnen:** https://heboob.github.io/focus/
+
+## Installieren
+
+1. Den Link oben in **Safari** öffnen.
+2. Unten auf **Teilen** tippen, dann **Zum Home-Bildschirm**.
+3. Focus ab jetzt nur noch über das Icon öffnen.
+
+## Was Focus kann
+
+- Eigene Trainingspläne, zum Beispiel Push/Pull/Legs, Torso/Limbs oder Arnold-Split
+- Beim Training: letztes Gewicht sehen, Vorschlag ist schon eingetragen, Satz abhaken
+- Erhöhungs-Vorschläge nach doppelter Progression
+- Pausen-Timer pro Übung, Aufwärmsätze zählen nicht mit
+- Zusammenfassung mit Vergleich zum letzten Mal und neuen Rekorden
+- Kalender, Wochenziel und Backup als Datei
+
+## Daten
+
+Alle Trainingsdaten bleiben auf dem Gerät. Es gibt kein Konto, und nichts wird hochgeladen.
+
+Dieses Repo enthält nur die veröffentlichte App, nicht den Quellcode.
