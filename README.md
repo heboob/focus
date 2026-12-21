@@ -28,9 +28,10 @@ und schlägt vor, wann mehr Gewicht drauf darf.
 - Kalender, Wochenziel und Backup als Datei
 - Mitteilung, wenn die Pause vorbei ist, auch bei gesperrtem Handy, und Erinnerung ans Wiegen
 - Automatisches Backup, auf dem Gerät verschlüsselt
+- COROS-Uhr verbinden (offizielles COROS MCP): Puls und Kalorien zum Training, Erholung, HRV, Ruhepuls und Schlaf, Uhr-Aktivitäten im Kalender
 
 ## Daten
 
-Alle Trainingsdaten bleiben auf dem Gerät. Es gibt kein Konto. Wer das automatische Backup einschaltet, lädt nur eine auf dem Gerät verschlüsselte Kopie hoch, die ohne den eigenen Wiederherstellungsschlüssel niemand lesen kann. Die Übungsbilder lädt der Browser direkt von ExerciseDB (exercisedb.dev); deren Server sieht dabei wie bei jeder Webseite die IP-Adresse.
+Alle Trainingsdaten bleiben auf dem Gerät. Es gibt kein Konto. Wer das automatische Backup einschaltet, lädt nur eine auf dem Gerät verschlüsselte Kopie hoch, die ohne den eigenen Wiederherstellungsschlüssel niemand lesen kann. Die Übungsbilder lädt der Browser direkt von ExerciseDB (exercisedb.dev); deren Server sieht dabei wie bei jeder Webseite die IP-Adresse. Wer COROS verbindet, erlaubt dem Focus-Server, die Daten der Uhr bei COROS abzurufen; der Zugang liegt nur dort und lässt sich in den Einstellungen jederzeit trennen.
 
 Dieses Repo enthält nur die veröffentlichte App, nicht den Quellcode.
