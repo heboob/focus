@@ -22,9 +22,11 @@ und schlägt vor, wann mehr Gewicht drauf darf.
 - Fortschritts-Diagramme, Trend-Karten und ein Hinweis bei Stillstand
 - Körpergewicht wöchentlich oder täglich eintragen, mit Verlauf
 - Kalender, Wochenziel und Backup als Datei
+- Mitteilung, wenn die Pause vorbei ist, auch bei gesperrtem Handy, und Erinnerung ans Wiegen
+- Automatisches Backup, auf dem Gerät verschlüsselt
 
 ## Daten
 
-Alle Trainingsdaten bleiben auf dem Gerät. Es gibt kein Konto, und nichts wird hochgeladen.
+Alle Trainingsdaten bleiben auf dem Gerät. Es gibt kein Konto. Wer das automatische Backup einschaltet, lädt nur eine auf dem Gerät verschlüsselte Kopie hoch, die ohne den eigenen Wiederherstellungsschlüssel niemand lesen kann.
 
 Dieses Repo enthält nur die veröffentlichte App, nicht den Quellcode.
