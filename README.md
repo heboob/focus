@@ -13,7 +13,7 @@ und schlägt vor, wann mehr Gewicht drauf darf.
 
 ## Was Focus kann
 
-- Eigene Trainingspläne, zum Beispiel Push/Pull/Legs, Torso/Limbs oder Arnold-Split
+- Eigene Trainingspläne selbst zusammenstellen, aus über 260 Übungen mit Suche und Filter nach Muskelgruppe
 - Beim Training: letztes Gewicht sehen, Vorschlag ist schon eingetragen, Satz abhaken
 - Erhöhungs-Vorschläge nach doppelter Progression
 - Pausen-Timer pro Übung, Aufwärmsätze zählen nicht mit
