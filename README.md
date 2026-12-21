@@ -17,6 +17,7 @@ und schlägt vor, wann mehr Gewicht drauf darf.
 - Trainingstage als Karten mit Vorschau, Start mit 3-2-1-Countdown
 - Beim Training: letztes Gewicht sehen, Vorschlag ist schon eingetragen, Satz abhaken
 - Animiertes Vorschaubild neben jeder Übung (von ExerciseDB, nur mit Internet)
+- Fehlt eine Übung, sucht Focus live bei ExerciseDB und legt sie mit einem Tipp an
 - Erhöhungs-Vorschläge nach doppelter Progression
 - Pausen-Timer pro Übung, Aufwärmsätze zählen nicht mit
 - Zusammenfassung mit Vergleich zum letzten Mal und neuen Rekorden
